@@ -46,7 +46,7 @@ File | Purpose
 `excluded-logins.sample.txt` | Sample exclusion list (pipe-delimited: `login | reason`).  Copy to `excluded-logins.txt` for your environment
 `excluded-logins.txt` | Your site-specific exclusion list.  Git-ignored so real login names are never committed
 `Generate-DrLoginScripts.ps1` | Generates DISABLE/ENABLE login scripts for DR testing, excluding logins from `excluded-logins.txt`
-`Check-DagSync.ps1` | Quick check of which server each endpoint resolves to and current LSN status (replaces `check-sync.cmd`)
+`Check-DagSync.ps1` | Quick check of which server each endpoint resolves to and current LSN status
 `Invoke-DagFailover.ps1` | PowerShell 7 failover wrapper.  Parameterized, with confirmation prompt and tab completion.
 `lsn-primary.sql` | Generated at runtime by step 04; excluded via `.gitignore`
 `lsn-secondary.sql` | Generated at runtime by step 04; excluded via `.gitignore`
@@ -98,7 +98,7 @@ To reverse direction, swap the `-Primary` and `-Secondary` values.
 
 To suppress the confirmation prompt, add `-Force`.
 
-**Legacy CMD (deprecated):**
+**Direct sqlcmd (without the PowerShell wrapper):**
 
 ```cmd
 sqlcmd -i distributed_ag_failover_main.sql ^
@@ -187,4 +187,4 @@ Step 9 attempts to update the DNS CNAME automatically via the PowerShell `DnsSer
 
 ## Author
 
-Hannah Vernon, 2022
+Hannah Vernon, 2022 - 2026
