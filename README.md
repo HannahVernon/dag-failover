@@ -187,4 +187,4 @@ Step 9 attempts to update the DNS CNAME automatically via the PowerShell `DnsSer
 
 ## Author
 
-Hannah Vernon, 2022
+Hannah Vernon, 2022 - 2026
