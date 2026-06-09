@@ -1,0 +1,10 @@
+# Runtime-generated LSN comparison files (created by step 04)
+lsn-primary.sql
+lsn-secondary.sql
+
+# Site-specific login exclusion list - never commit real login names.
+# Use excluded-logins.sample.txt as a template.
+excluded-logins.txt
+
+# PDF documents - may contain real infrastructure names; never commit.
+*.pdf

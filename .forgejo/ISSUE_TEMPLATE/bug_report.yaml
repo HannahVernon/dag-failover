@@ -1,0 +1,73 @@
+name: Bug Report
+about: Report a problem with the Distributed AG failover toolkit
+title: '[Bug]: '
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug report.  Please provide as much detail as
+        you can so the problem can be reproduced and fixed.
+
+        Do **not** include real server names, hostnames, IP addresses, or credentials in
+        this report.  Replace them with generic placeholders (for example, `SERVER1`,
+        `sqlag.example.com`).
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of what the bug is.
+      placeholder: Describe what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact steps (command line, parameters, and step number) that trigger the problem.
+      placeholder: |
+        1. Run Invoke-DagFailover.ps1 with these parameters: ...
+        2. At step ...
+        3. See error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Paste the relevant sqlcmd / PowerShell output.  This is automatically formatted as code.
+      render: shell
+    validations:
+      required: false
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: The OS and version where the toolkit was run.
+      placeholder: ex. Windows Server 2022
+    validations:
+      required: true
+  - type: input
+    id: sql-version
+    attributes:
+      label: SQL Server version
+      description: Output of SELECT @@VERSION on the primary replica.
+      placeholder: ex. SQL Server 2022 (16.0.4115.5)
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Toolkit version
+      description: The commit SHA, tag, or branch of this repository you are running.
+      placeholder: ex. main @ 95b1042
+    validations:
+      required: true
